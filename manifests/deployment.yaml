@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/hmchung2/argocd-example-app:v1.0.0
+          image: ghcr.io/hmchung2/argocd-example-app:v1.0.1
           ports:
             - containerPort: 8080
